@@ -5,10 +5,9 @@ I'm an undergraduate student researcher in robotics. I love the mathematics behi
 [Academic website](https://albert-ludwig.github.io/) · [LinkedIn](www.linkedin.com/in/haoran-ji-7ab3a9311)
 ## Research interests
 
-- **Mathematics for robotics**
-- **Robot control**, model predictive control (MPC) and learning-based control
-- **Optimization**, convex optimization
-- **Robot design**
+- **Robot control**
+- **Convex Optimization**
+- **Robot Design**
 
 ## My study notes:
 [Johnson Ji study notes](https://github.com/Albert-Ludwig/Study_Notes.git)
