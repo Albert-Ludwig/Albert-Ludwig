@@ -7,7 +7,7 @@ I'm an undergraduate student researcher in robotics. I love the mathematics behi
 
 - **Robotic Control Problem**
 - **Convex Optimization**
-- **Designation of Robot**
+- **Design of the Robot**
 
 ## My study notes:
 [Johnson Ji study notes](https://github.com/Albert-Ludwig/Study_Notes.git)
