@@ -2,7 +2,7 @@
 
 I'm an undergraduate student researcher in robotics. I love the mathematics behind robotic systems and the questions that emerge where robotics meets other fields. I also enjoy psychology and literature, especially classical Russian literature of the 19th century.
 
-[Academic website](https://albert-ludwig.github.io/) · [LinkedIn](in/haoran-ji-7ab3a9311)
+[Academic website](https://albert-ludwig.github.io/) · [LinkedIn](https://www.linkedin.com/in/haoran-ji-7ab3a9311/)
 ## Research interests
 
 - **Robot control**
