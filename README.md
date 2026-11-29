@@ -2,8 +2,7 @@
 
 I'm an undergraduate student researcher in robotics. I love the mathematics behind robotic systems and the questions that emerge where robotics meets other fields. I also enjoy psychology and literature, especially classical Russian literature of the 19th century.
 
-[Academic website](https://albert-ludwig.github.io/) · [Research](https://albert-ludwig.github.io/research/) · [Projects](https://albert-ludwig.github.io/projects/) · [CV](https://github.com/Albert-Ludwig/Albert-Ludwig/blob/main/Johnson%20Ji%20CV.md)
-
+[Academic website](https://albert-ludwig.github.io/) · [LinkedIn](www.linkedin.com/in/haoran-ji-7ab3a9311)
 ## Research interests
 
 - **Mathematics for robotics**
