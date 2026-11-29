@@ -5,9 +5,9 @@ I'm an undergraduate student researcher in robotics. I love the mathematics behi
 [Academic website](https://albert-ludwig.github.io/) · [LinkedIn](https://www.linkedin.com/in/haoran-ji-7ab3a9311/)
 ## Research interests
 
-- **Robot control**
+- **Robotic Control Problem**
 - **Convex Optimization**
-- **Robot Design**
+- **Designation of Robot**
 
 ## My study notes:
 [Johnson Ji study notes](https://github.com/Albert-Ludwig/Study_Notes.git)
