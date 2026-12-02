@@ -6,7 +6,7 @@ In the summer of 2026, I joined Professor Smith's ASL at the University of Water
 
 In the fall of 2026, I joined the ARCO Lab at McMaster University under Professor Giamou, where I work on Gaussian process-based autonomous robotic sampling and temperature prediction. I find this research area fascinating and would be happy to connect on [LinkedIn](https://www.linkedin.com/in/haoran-ji-7ab3a9311/)!
 
-[Academic website](https://albert-ludwig.github.io/) · [LinkedIn](https://www.linkedin.com/in/haoran-ji-7ab3a9311/)
+[Academic website](https://albert-ludwig.github.io/)
 ## Research interests
 
 - **Robotic Control Problem**
