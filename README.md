@@ -22,27 +22,22 @@ I find robotics fascinating, this is the future of the applied science and autom
 ## My study notes:
 [Johnson Ji study notes](https://github.com/Albert-Ludwig/Study_Notes.git)
 
-## Tools I use
+## Toolbox
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ros%2Cpy%2Ccpp%2Cpytorch%2Cdocker%2Clinux%2Cgit&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=ros%2Cpy%2Ccpp%2Cpytorch%2Cdocker%2Clinux%2Cgit&amp;theme=light" alt="ROS 2, Python, C++, PyTorch, Docker, Linux, and Git" width="440">
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/ros-dark.svg"><img src="assets/tools/ros-light.svg" width="94" height="38" alt="ROS 2"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/python-dark.svg"><img src="assets/tools/python-light.svg" width="102" height="38" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/cplusplus-dark.svg"><img src="assets/tools/cplusplus-light.svg" width="83" height="38" alt="C++"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/pytorch-dark.svg"><img src="assets/tools/pytorch-light.svg" width="111" height="38" alt="PyTorch"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/docker-dark.svg"><img src="assets/tools/docker-light.svg" width="101" height="38" alt="Docker"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/linux-dark.svg"><img src="assets/tools/linux-light.svg" width="92" height="38" alt="Linux"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/git-dark.svg"><img src="assets/tools/git-light.svg" width="75" height="38" alt="Git"></picture>
 </p>
 
-## GitHub activity
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Albert-Ludwig&amp;show_icons=true&amp;custom_title=GitHub%20Stats&amp;theme=github_dark&amp;disable_animations=true">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=Albert-Ludwig&amp;show_icons=true&amp;custom_title=GitHub%20Stats&amp;theme=default&amp;disable_animations=true" alt="GitHub stats for Albert-Ludwig, including stars, commits, pull requests, and issues" width="390">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Albert-Ludwig&amp;layout=compact&amp;langs_count=8&amp;card_width=380&amp;exclude_repo=albert-ludwig.github.io&amp;theme=github_dark&amp;disable_animations=true">
-    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Albert-Ludwig&amp;layout=compact&amp;langs_count=8&amp;card_width=380&amp;exclude_repo=albert-ludwig.github.io&amp;theme=default&amp;disable_animations=true" alt="Most used languages by code size across Albert-Ludwig's public project repositories" width="340">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Albert-Ludwig/Albert-Ludwig/contribution-snake/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Albert-Ludwig/Albert-Ludwig/contribution-snake/github-snake.svg" alt="Animated snake moving across Albert Ludwig’s GitHub contribution graph">
+</picture>
 
 ## Publications
 
