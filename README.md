@@ -1,4 +1,7 @@
-# Hi, I'm Johnson Haoran Ji 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <img src="header-light.svg" width="720" alt="Albert Ludwig. I contribute to the development of robotics and extend the boundary of technology">
+</picture>
 
 Hi, I'm Johnson Haoran Ji, an undergraduate student in Mechatronics Engineering at McMaster University. My research interests lie in robotics.
 

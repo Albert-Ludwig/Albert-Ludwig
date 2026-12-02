@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="250" viewBox="0 0 720 250" role="img" aria-labelledby="title desc">
+<title id="title">Albert Ludwig</title>
+<desc id="desc">I contribute to the development of robotics and extend the boundary of technology</desc>
+<style>
+text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.url {font-size:15px;fill:#596d85} .name {font-size:32px;font-weight:700;fill:#122641}
+.initials {font-size:24px;font-weight:700;fill:#2169cf} .line {font-size:18px;fill:#122641}
+.cover {animation:typing 12s steps(80,end) infinite} .cursor {animation:blink .9s step-end infinite}
+@keyframes typing {0%,5%{transform:translateX(0)} 52%,78%{transform:translateX(624px)} 95%,100%{transform:translateX(0)}}
+@keyframes blink {0%,49%{opacity:1} 50%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce) {.cover,.cursor{animation:none} .cover{opacity:0}}
+</style>
+<defs><clipPath id="window"><rect x="1" y="1" width="718" height="248" rx="15"/></clipPath></defs>
+<g clip-path="url(#window)">
+<rect width="720" height="250" fill="#ffffff"/><rect width="720" height="50" fill="#f1f5fa"/><path d="M0 50H720" stroke="#d9e3ef"/>
+<circle cx="26" cy="25" r="5" fill="#c9d6e5"/><circle cx="43" cy="25" r="5" fill="#c9d6e5"/><circle cx="60" cy="25" r="5" fill="#c9d6e5"/>
+<text class="url" x="87" y="31">albert-ludwig.github.io</text>
+<rect x="34" y="78" width="60" height="60" rx="14" fill="#000000"/>
+<g fill="#ffffff" transform="translate(39 122) scale(.024 -.024)"><path d="M705 199Q554 -20 369 -20Q236 -20 153.0 89.0Q70 198 70 369Q70 601 191.5 832.5Q313 1064 505.0 1207.0Q697 1350 881 1350Q1000 1350 1070.5 1270.5Q1141 1191 1141 1057Q1141 745 831 561V150Q831 91 838.5 71.0Q846 51 879 51Q953 51 1053 182L1085 156Q1016 57 960.0 17.0Q904 -23 842 -23Q774 -23 739.0 14.0Q704 51 705 199ZM831 616Q942 672 1000.5 771.5Q1059 871 1059 991Q1059 1118 985.0 1192.0Q911 1266 788 1266Q564 1266 379.5 1029.0Q195 792 195 463Q195 283 260.0 173.0Q325 63 428 63Q459 63 489.5 72.5Q520 82 549.5 100.5Q579 119 607.0 147.0Q635 175 670.0 228.5Q705 282 705 297V514Q671 510 647 510Q543 510 481.5 571.5Q420 633 420 735Q420 834 480.5 928.5Q541 1023 647 1073L662 1051Q510 924 510 772Q510 682 558.5 628.5Q607 575 690 575H705V979L831 1047Z"/><path d="M625 152Q707 235 707 311Q707 368 668.5 451.0Q630 534 548 631Q467 729 439.5 797.5Q412 866 412 934Q412 1089 548.5 1214.0Q685 1339 891 1339Q1057 1339 1158.5 1255.5Q1260 1172 1260 1038Q1260 912 1169.5 818.5Q1079 725 961 725Q867 725 811.5 776.0Q756 827 756 909Q756 1033 885 1096L899 1075Q831 1020 831 944Q831 879 881.5 829.5Q932 780 1001 780Q1076 780 1127.0 838.5Q1178 897 1178 983Q1178 1105 1075.0 1194.5Q972 1284 825 1284Q690 1284 603.0 1204.5Q516 1125 516 1018Q516 891 647 737Q797 563 797 397Q797 263 678 133Q867 53 973 53Q1093 53 1200 207L1231 182Q1165 78 1082.0 29.0Q999 -20 868 -20Q763 -20 569 57Q420 -27 289 -27Q208 -27 153.0 5.0Q98 37 98 84Q98 137 167.0 175.0Q236 213 334 213Q435 213 625 152ZM514 78Q353 158 272 158Q168 158 168 104Q168 74 215.0 48.5Q262 23 324 23Q412 23 514 78Z" transform="translate(950 0)"/></g>
+<text class="name" x="112" y="117">Albert Ludwig</text>
+<text class="line" x="36" y="192" textLength="620" lengthAdjust="spacingAndGlyphs">I contribute to the development of robotics and extend the boundary of technology</text>
+<g class="cover"><rect x="36" y="168" width="650" height="36" fill="#ffffff"/><rect class="cursor" x="36" y="171" width="2.5" height="24" rx="1" fill="#2169cf"/></g>
+</g><rect x="0.75" y="0.75" width="718.5" height="248.5" rx="15" fill="none" stroke="#d9e3ef" stroke-width="1.5"/>
+</svg>
