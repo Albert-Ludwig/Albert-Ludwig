@@ -19,7 +19,7 @@ I find robotics is fascinating, this is the future of the applied science and au
 - [**Autonomous Sampling Based On Gaussian Process**](https://github.com/Albert-Ludwig/4RP3_ARCO_Lab_Research)
 
 ## My study notes:
-[Johnson Ji study notes](https://github.com/Albert-Ludwig/Study_Notes.git)
+📜 [Johnson Ji study notes](https://github.com/Albert-Ludwig/Study_Notes.git)
 
 ## Toolbox
 
