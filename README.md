@@ -25,12 +25,12 @@ I'm an undergraduate student researcher in robotics. I love the mathematics behi
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Albert-Ludwig&amp;show_icons=true&amp;custom_title=GitHub%20Stats&amp;theme=github_dark&amp;disable_animations=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=Albert-Ludwig&amp;show_icons=true&amp;custom_title=GitHub%20Stats&amp;theme=default&amp;disable_animations=true" alt="GitHub stats for Albert-Ludwig, including stars, commits, pull requests, and issues" width="390">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Albert-Ludwig&amp;show_icons=true&amp;custom_title=GitHub%20Stats&amp;theme=github_dark&amp;disable_animations=true">
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=Albert-Ludwig&amp;show_icons=true&amp;custom_title=GitHub%20Stats&amp;theme=default&amp;disable_animations=true" alt="GitHub stats for Albert-Ludwig, including stars, commits, pull requests, and issues" width="390">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Albert-Ludwig&amp;layout=compact&amp;langs_count=8&amp;card_width=380&amp;exclude_repo=albert-ludwig.github.io&amp;theme=github_dark&amp;disable_animations=true">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Albert-Ludwig&amp;layout=compact&amp;langs_count=8&amp;card_width=380&amp;exclude_repo=albert-ludwig.github.io&amp;theme=default&amp;disable_animations=true" alt="Most used languages by code size across Albert-Ludwig's public project repositories" width="340">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Albert-Ludwig&amp;layout=compact&amp;langs_count=8&amp;card_width=380&amp;exclude_repo=albert-ludwig.github.io&amp;theme=github_dark&amp;disable_animations=true">
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Albert-Ludwig&amp;layout=compact&amp;langs_count=8&amp;card_width=380&amp;exclude_repo=albert-ludwig.github.io&amp;theme=default&amp;disable_animations=true" alt="Most used languages by code size across Albert-Ludwig's public project repositories" width="340">
   </picture>
 </p>
 
