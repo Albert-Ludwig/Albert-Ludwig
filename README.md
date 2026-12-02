@@ -4,7 +4,9 @@ Hi, I'm Johnson Haoran Ji, an undergraduate student in Mechatronics Engineering 
 
 In the summer of 2026, I joined Professor Smith's ASL at the University of Waterloo, where I worked on social navigation and deployed it on a Clearpath Jackal robot.
 
-In the fall of 2026, I joined the ARCO Lab at McMaster University under Professor Giamou, where I work on Gaussian process-based autonomous robotic sampling and temperature prediction. I find this research area fascinating and would be happy to connect on [LinkedIn](https://www.linkedin.com/in/haoran-ji-7ab3a9311/)!
+In the fall of 2026, I joined the ARCO Lab at McMaster University under Professor Giamou, where I work on Gaussian process-based autonomous robotic sampling and temperature prediction. 
+
+I find robotics fascinating, this is the future of the applied science and automation, and would be happy to connect on [LinkedIn](https://www.linkedin.com/in/haoran-ji-7ab3a9311/)!
 
 [Academic website](https://albert-ludwig.github.io/)
 ## Research interests
