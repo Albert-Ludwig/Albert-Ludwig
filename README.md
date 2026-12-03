@@ -3,7 +3,7 @@
   <img src="header-light.svg" width="720" alt="Albert Ludwig. I contribute to the development of robotics and extend the boundary of technology">
 </picture>
 
-Hi, I'm Johnson Haoran Ji, an undergraduate student in Mechatronics Engineering at McMaster University. My research interests lie in robotics.
+Hi, I'm Johnson Haoran Ji, a robotics researcher. My research interests lie in robotics.
 
 In the summer of 2026, I joined Professor Smith's ASL at the University of Waterloo, where I worked on social navigation and deployed it on a Clearpath Jackal robot.
 
