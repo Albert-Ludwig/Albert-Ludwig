@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" width="720" alt="McMaster University crest. Dedicated to pushing the boundaries of science.">
+  <img src="header-light.svg" width="720" alt="Albert Ludwig. McMaster University crest. Dedicated to pushing the boundaries of science.">
 </picture>
 
 Hi, I'm Johnson Haoran Ji, a robotics researcher. 
