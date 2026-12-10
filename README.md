@@ -18,8 +18,10 @@ I find robotics is fascinating, this is the future of the applied science and au
 - [**Social Navigation on Autonomous Robot**](https://github.com/Albert-Ludwig/Unversity-of-Waterloo-Summer-Research-2026)
 - [**Autonomous Temperature Sampling Based On Gaussian Process**](https://github.com/Albert-Ludwig/4RP3_ARCO_Lab_Research)
 
-## My study notes:
-📜 [Johnson Ji study notes](https://github.com/Albert-Ludwig/Study_Notes.git)
+## Publications
+
+[**SoGuDiff: Socially Guided Diffusion for Steerable, Norm-Grounded Robot Navigation**](https://arxiv.org/abs/2609.30560)  
+Under review at *IEEE Robotics and Automation Letters*.
 
 ## Toolbox
 
@@ -37,8 +39,3 @@ I find robotics is fascinating, this is the future of the applied science and au
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Albert-Ludwig/Albert-Ludwig/contribution-snake/github-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/Albert-Ludwig/Albert-Ludwig/contribution-snake/github-snake.svg" alt="Animated snake moving across Albert Ludwig’s GitHub contribution graph">
 </picture>
-
-## Publications
-
-[**SoGuDiff: Socially Guided Diffusion for Steerable, Norm-Grounded Robot Navigation**](https://arxiv.org/abs/2609.30560)  
-Under review at *IEEE Robotics and Automation Letters*.
