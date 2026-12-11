@@ -12,7 +12,7 @@ In the fall of 2026, I joined the ARCO Lab at McMaster University under Professo
 I find robotics is fascinating, this is the future of the applied science and automation, and would be happy to connect on [LinkedIn](https://www.linkedin.com/in/haoran-ji-7ab3a9311/)!
 
 ## **More about me:**
-🎓 [Academic website](https://albert-ludwig.github.io/)
+🎓 [**Academic website**](https://albert-ludwig.github.io/)
 ## Research interests
 
 - [**Social Navigation on Autonomous Robot**](https://github.com/Albert-Ludwig/Unversity-of-Waterloo-Summer-Research-2026)
